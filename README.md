@@ -1,18 +1,81 @@
-# React + Vite
+# React BMI Calculator
 
-This template provides a minimal setup to get React working in Vite with HMR and some Oxlint rules.
+A responsive BMI (Body Mass Index) Calculator built with React that calculates BMI, determines the user's weight category, and displays the healthy weight range.
 
-Currently, two official plugins are available:
+## Features
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+- Calculate BMI instantly
+- Input validation
+- Prevents invalid height and weight values
+- Displays BMI category (Underweight, Normal Weight, Overweight, Obesity)
+- Shows healthy weight range
+- Color-coded results
+- Reset button
+- Responsive design
 
-## React Compiler
+## Tech Stack
 
-The React Compiler is enabled on this template. See [this documentation](https://react.dev/learn/react-compiler) for more information.
+- React
+- JavaScript (ES6+)
+- HTML5
+- CSS3
+- Vite
 
-Note: This will impact Vite dev & build performances.
+## Installation
 
-## Expanding the Oxlint configuration
+Clone the repository
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and Oxlint's TypeScript related rules in your project.
+```bash
+git clone https://github.com/himanshi2230/bmi-calculator.git
+```
+
+Navigate to the project folder
+
+```bash
+cd bmi-calculator
+```
+
+Install dependencies
+
+```bash
+npm install
+```
+
+Start the development server
+
+```bash
+npm run dev
+```
+
+## Project Structure
+
+```
+src/
+├── assets/
+├── App.jsx
+├── App.css
+└── main.jsx
+```
+
+## What I Learned
+
+- React Components
+- useState Hook
+- Event Handling
+- Form Validation
+- Conditional Rendering
+- JavaScript Calculations
+- Responsive UI Design
+
+## Future Improvements
+
+- Metric / Imperial Unit Toggle
+- BMI History
+- Local Storage Support
+- Dark / Light Mode
+
+## Author
+
+**Himanshi**
+
+GitHub: https://github.com/himanshi2230
